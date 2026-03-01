@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saweria Alert</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <div class="alert-wrapper">
+    <div class="glow-ring"></div>
+    <div class="card">
+
+      <div class="corner corner-tl"></div>
+      <div class="corner corner-tr"></div>
+      <div class="corner corner-bl"></div>
+      <div class="corner corner-br"></div>
+
+      <!-- Mascot -->
+      <div class="mascot-col">
+        <div class="mascot-bg"></div>
+        <img class="mascot-img"
+             src="https://media.tenor.com/VOTj4yADabMAAAAi/cats-animated.gif"
+             alt="Mascot">
+      </div>
+
+      <!-- Text -->
+      <div class="text-col">
+
+        <div class="badge">
+          <div class="badge-dot"></div>
+          <span class="badge-text">SAWERIA DONATION</span>
+        </div>
+
+        <div class="donator-row">
+          <!-- ✅ Variabel Saweria -->
+          <div class="donator-name">{donator}</div>
+          <div class="memberikan">memberikan</div>
+        </div>
+
+        <div class="amount-row">
+          <span class="currency">Rp</span>
+          <!-- ✅ Variabel Saweria -->
+          <span class="amount-value">{amount}</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="message-row">
+          <!-- ✅ Variabel Saweria -->
+          <div class="message-text">{message}</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
